@@ -1,0 +1,23 @@
+.boxCentered{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.boxOne{
+    width: 300px;
+    height: 300px;
+    background-color: yellow;
+}
+.boxTwo{
+    width: 300px;
+    height: 300px;
+    background-color: red;
+}
+#click{
+    padding: 10px 5px;
+    border-radius: 10px;
+    background-color: rgb(198, 10, 10);
+    color: white;
+}
